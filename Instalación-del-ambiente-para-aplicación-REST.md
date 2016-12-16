@@ -51,3 +51,7 @@
 * Descargar y copiar el JDBC Connector [“Mysql JDBC Connector Platform Independent”](http://dev.mysql.com/downloads/connector/j/) que es el “mysql-connector-java-5.1.x.jar” en `$GLASSFISH_HOME/lib`
 * Ejecutar el comando “asadmin start-domain” (si se está en windows, iniciar la consola con permisos de administrador)
 * Entrar a localhost:4848 para entrar a la consola de administración.
+
+# 6. Instalación de Neo4J
+
+* Ingresar a la [página de descargas](https://neo4j.com/download/community-edition/) y descargar el archivo correspondiente a su sistema operativo.
