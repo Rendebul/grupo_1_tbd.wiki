@@ -2,7 +2,9 @@
 
 * Descargar [Mysql Server](http://dev.mysql.com/downloads/mysql/), seguir las instrucciones de instalación y asegurarse de conocer la contraseña del usuario “root”.
 * Descargar e instalar [Mysql Workbench](https://www.mysql.com/products/workbench/) y configurar una conexion al Mysql Server Local.
-* Descargar e instalar la base de datos [Sakila](https://dev.mysql.com/doc/index-other.html), siguiendo las instrucciones en el [enlace siguiente](http://dev.mysql.com/doc/sakila/en/sakila-installation.html). (NOTA: Si no pueden ejecutar mysql en la línea de comandos asegurarse que la carpeta bin de mysql este exportada en las variables del PATH.)
+* Descargar e instalar la base de datos relacional de este [repositorio](https://github.com/Rendebul/grupo_1_tbd/blob/master/Dump20161104.sql), copiando y añadiendo el script SQL en MySQL Workbench.
+
+(NOTA: Si no pueden ejecutar mysql en la línea de comandos asegurarse que la carpeta bin de mysql este exportada en las variables del PATH.)
 
 `MYSQL_HOME=/usr/local/mysql-5.6.27-osx10.8-x86_64`  
 `export PATH=$PATH:$MYSQL_HOME/bin`
